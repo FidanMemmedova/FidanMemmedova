@@ -52,7 +52,7 @@ Proven success in delivering high-quality projects as a remote front-end develop
   <a href="https://www.linkedin.com/in/fidan-mammadova-9666041b7/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40"/>
   </a>
-  <a href="https://instagram.com/fidanmemmedova" target="_blank">
+  <a href="https://instagram.com/fidancyhn target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" width="40" height="40"/>
   </a>
 </p>
