@@ -9,16 +9,9 @@ I build production web applications with React, Next.js and TypeScript. I curren
 | Area | Technologies |
 |:--|:--|
 | **Every day** | React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Query, Material UI, Tailwind CSS, SCSS |
-| **Also used** | Chakra UI, Ant Design, Bootstrap, jQuery, React Native |
+| **Also used** | Chakra UI, Ant Design, Bootstrap, jQuery, React Native, Flutter, Dart |
 | **Server side** | Node.js, Express, PostgreSQL · C#, ASP.NET MVC, .NET Web API, SQL Server, MongoDB |
 | **Deployment** | Docker, Caddy, Linux |
-| **Learning** | Flutter, Dart |
-
-## Data Fabric
-
-An educational platform for training and examinations that I built and run on my own. It has a public website, a student environment, a teacher and administration panel, and a separate desktop examination application. Practical tasks are done in a browser-based Excel simulator and graded automatically.
-
-Frontend, Node.js and Express backend, PostgreSQL database and deployment are all my own work.
 
 ## Background
 
