@@ -6,7 +6,7 @@ I build production web applications with React, Next.js and TypeScript. I curren
 
 ## Stack
 
-| | |
+| Area | Technologies |
 |:--|:--|
 | **Every day** | React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Query, Material UI, Tailwind CSS, SCSS |
 | **Also used** | Chakra UI, Ant Design, Bootstrap, jQuery, React Native |
