@@ -1,58 +1,33 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/59734313/157189039-c09b3e38-9f42-42c0-ab54-14f1574190a7.gif" width="400" alt="coding animation">
-</div>
+# Fidan Mammadova
 
-# 👋 Welcome to my Coding World!
+**Senior Frontend Engineer** · Baku, Azerbaijan
 
-### 💻 A passionate Front-End Developer from Azerbaijan
+I build production web applications with React, Next.js and TypeScript. I currently work at [CuddlyNest](https://www.cuddlynest.com), a global travel and accommodation platform, on search, property details, booking, checkout and payment.
 
----
+## Stack
 
-### ⚙️ Technical Proficiency
-**Expert in:** React, Next.js, React Query, Redux, Redux Toolkit, TypeScript, JavaScript, jQuery, Bootstrap, CSS, SCSS, Tailwind CSS, Chakra UI, Ant Design, HTML5.
+| | |
+|:--|:--|
+| **Every day** | React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Query, Material UI, Tailwind CSS, SCSS |
+| **Also used** | Chakra UI, Ant Design, Bootstrap, jQuery, React Native |
+| **Server side** | Node.js, Express, PostgreSQL · C#, ASP.NET MVC, .NET Web API, SQL Server, MongoDB |
+| **Deployment** | Docker, Caddy, Linux |
+| **Learning** | Flutter, Dart |
 
-### 🧩 Backend Knowledge
-Familiar with **C# MVC** for backend development and **Microsoft SQL** for database management.
+## Data Fabric
 
-### 🌍 Remote Work Experience
-Proven success in delivering high-quality projects as a remote front-end developer.
+An educational platform for training and examinations that I built and run on my own. It has a public website, a student environment, a teacher and administration panel, and a separate desktop examination application. Practical tasks are done in a browser-based Excel simulator and graded automatically.
 
----
+Frontend, Node.js and Express backend, PostgreSQL database and deployment are all my own work.
 
-👨‍💻 **All of my projects are available at** [My Projects](#)
+## Background
 
----
+- **Senior Frontend Engineer**, CuddlyNest
+- **Frontend Developer**, Kassavirtanen (remote, Finland)
+- **Frontend Developer**, Marcode Agency
+- **Software Programming Instructor**, Code Academy, 2023 to 2026, more than 200 students
+- **BSc in Computer Science**, Baku State University, 2019 to 2023
 
-### 🛠️ Languages and Tools
+## Contact
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40" style="filter: invert(1)"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/chakra-ui/chakra-ui/main/logo/logomark-colored.svg" width="40" height="40" alt="Chakra UI"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" width="40" height="40" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40" height="40" style="filter: invert(1)" alt="Express"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" width="40" height="40" alt=".NET"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40" height="40" alt="SQL Server"/>
-</p>
-
----
-
-### 🤝 Connect with me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/fidan-mammadova-9666041b7/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40"/>
-  </a>
-  <a href="https://instagram.com/fidancyhn/ target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" width="40" height="40"/>
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/fidan-mammadova-9666041b7/) · [Instagram](https://instagram.com/fidancyhn/) · [All repositories](https://github.com/FidanMemmedova?tab=repositories)
